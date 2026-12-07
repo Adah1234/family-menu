@@ -1,0 +1,2 @@
+# Netlify only: send the old Netlify address to the main domain (DigitalOcean ignores this file)
+https://nutrition-diet1.netlify.app/*  https://familymenuall.com/:splat  301!
