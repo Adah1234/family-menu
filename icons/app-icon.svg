@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><title>Family Menu</title><rect width="512" height="512" rx="112" fill="#2f6046"/><rect x="12" y="12" width="488" height="488" rx="103" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="2"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="283" cy="266" r="139" fill="#fcf6e9"/>
+<circle cx="283" cy="266" r="116" stroke="#d7dfc9" stroke-width="6"/>
+<path d="M239 303c-45-74 20-133 98-129 7 80-36 133-98 129Z" fill="#93ae78"/>
+<path d="m224 324 78-101" stroke="#426847" stroke-width="10"/>
+<path d="m257 282 33-2m-21-18-3-29" stroke="#426847" stroke-width="8"/>
+<path d="M95 158v68c0 28 42 28 42 0v-68m-21 0v212" stroke="#fcf6e9" stroke-width="14"/>
+<path d="M252 362c18 7 41 7 58 0" stroke="#d7dfc9" stroke-width="6"/>
+</g></svg>

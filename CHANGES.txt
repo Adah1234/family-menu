@@ -1,0 +1,39 @@
+FINAL ICON EDITION — 12 OCTOBER 2026
+===================================
+
+VISUAL SYSTEM
+33 original food illustrations with consistent outlines, proportions, soft
+backgrounds and a coordinated sage, cream, terracotta and berry palette.
+36 matching interface icons, used for navigation, actions, protein groups,
+meal slots, shopping headings, reminder settings and relevant guide headings.
+
+Identity refreshed across the header, SVG/PNG favicons, Apple touch icon,
+192/512/1024-pixel app icons and maskable exports. A monochrome notification
+badge is included separately from the full-colour launcher icon.
+
+MEANING AND INTERACTION
+Meal illustrations classify the main dish before comma-separated sides.
+Fruit matching distinguishes names such as pineapple and apple.
+The table scene uses the day's lunch, dinner and snack instead of fixed food.
+Calendar/week dots remain compact; larger protein labels now use silhouettes.
+Favourite and completion states preserve their text labels and SVG icons.
+Copy confirmation retains an icon before and after the temporary success state.
+
+RESPONSIVE AND ACCESSIBLE DETAILS
+More consistent icon spacing, navigation alignment and button dimensions.
+Meal cards, reminders and search results adapt to smaller screens.
+The existing system-driven dark theme is retained. Decorative icons are
+hidden from assistive technology; existing labels remain visible.
+Subtle steam and confirmation animations replace the more active movements,
+with reduced-motion support.
+
+DELIVERY
+All icon code and imagery is local and works without an icon CDN.
+An icon-preview.html gallery and editable vector sources are included.
+The offline cache includes the new CSS, JavaScript, SVGs and icon images.
+Navigation caching preserves the privacy page without overwriting index.html.
+Cache cleanup is limited to Family Menu caches, not unrelated origin caches.
+
+PRESERVED
+All seven regional datasets (365 days each), menu text, vegetarian swaps,
+diet guidance, original contact address and existing local-storage keys.

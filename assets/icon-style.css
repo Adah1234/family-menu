@@ -1,0 +1,149 @@
+/* Family Menu icon system — interface, illustrations, responsive states. */
+.ui-icon{width:20px;height:20px;display:inline-block;flex:0 0 auto;vertical-align:-.2em;pointer-events:none;overflow:visible}
+.ui-icon.is-filled{fill:currentColor}
+.brand{align-items:center;row-gap:12px;padding-block:16px 12px}
+.brand h1{display:flex;gap:11px;align-items:center;font-size:1.38rem;line-height:1.25}
+.brand-mark{width:40px;height:40px;flex:0 0 auto;border-radius:12px;box-shadow:0 3px 8px #214b3514}
+.brand-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.region-picker{display:inline-flex;align-items:center;gap:4px;padding-left:9px;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.region-picker .ui-icon{width:16px;height:16px}
+.region-picker .regionsel{border:0!important;background:transparent!important;padding-left:3px;max-width:155px}
+nav.tabs{gap:3px;padding-block:1px 10px;scroll-padding-inline:8px}
+nav.tabs button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:9px 11px;white-space:nowrap;transition:background .18s,color .18s;scroll-margin:10px}
+nav.tabs button:hover:not([aria-selected="true"]){background:var(--sunk);color:var(--fg)}
+nav.tabs button .ui-icon{width:18px;height:18px;stroke-width:1.8}
+nav.tabs button[aria-selected="true"]{box-shadow:0 2px 5px #20452d12}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;line-height:1.35;transition:border-color .18s,background .18s}
+.btn.icon{width:42px;height:42px}
+.btn.icon .ui-icon{width:20px;height:20px}
+.btn:disabled{opacity:.4;cursor:default}
+.btn:disabled:hover{border-color:var(--line)}
+.fav .ui-icon{width:17px;height:17px}
+.fav[aria-pressed="true"] .ui-icon{fill:currentColor}
+.vegswitch{min-height:36px;gap:7px}
+.vegswitch>.ui-icon{width:16px;height:16px;color:var(--veg)}
+.scene{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-top:18px}
+.scene .table-scene{max-height:148px;min-height:100px;width:100%;display:block}
+.meals{gap:12px}
+.meal{grid-template-columns:80px minmax(0,1fr) 36px;padding:16px 18px;gap:16px;border-radius:16px;box-shadow:0 2px 3px #17352203;transition:border-color .18s,box-shadow .18s}
+.meal .art{width:80px;height:80px;background:transparent;border-radius:50%;display:grid;place-items:center;align-self:center}
+.meal .art .food-icon{width:80px;height:80px;display:block;overflow:visible}
+.meal .slot{align-items:center;gap:7px;margin-bottom:5px;flex-wrap:wrap;line-height:1.35}
+.meal .slot>.ui-icon{width:15px;height:15px;color:var(--accent)}
+.meal .slot time{margin-left:3px;padding-left:10px;border-left:1px solid var(--line)}
+.meal .what .tag{align-items:flex-start;margin-top:5px;line-height:1.45}
+.protein-icon{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;flex:0 0 auto}
+.protein-icon .ui-icon{width:17px;height:17px;stroke-width:1.9}
+.chip .protein-icon .ui-icon{width:16px;height:16px}
+.meal .tag .protein-icon{padding-top:1px}
+.meal.done .art{filter:saturate(.6);opacity:.8}
+.check{width:36px;height:36px;padding:0;border:1.5px solid var(--line);color:var(--line);transition:background .18s,border-color .18s,color .18s}
+.check .ui-icon{width:18px;height:18px;stroke-width:2.2;opacity:0}
+.check:hover{border-color:var(--accent);color:var(--accent)}
+.check:hover .ui-icon,.check:focus-visible .ui-icon{opacity:.5}
+.meal.done .check .ui-icon{opacity:1}
+.swap b{display:inline-flex;align-items:center;gap:4px}
+.swap b .ui-icon{width:13px;height:13px}
+.search-input{position:relative;display:flex;align-items:center;flex:1 1 240px;min-width:0}
+.search-input>.ui-icon{position:absolute;left:16px;width:19px;height:19px;color:var(--muted)}
+.searchbox .search-input input[type="search"]{width:100%;padding-left:44px}
+.res{grid-template-columns:58px minmax(0,1fr);column-gap:12px;padding:13px 15px;border-radius:14px}
+.res .art{grid-row:span 5;align-self:start}
+.res .art .food-icon{width:56px;height:56px;display:block}
+.res .h{flex-wrap:wrap;align-items:center}
+.res .h>.ui-icon{width:14px;height:14px;color:var(--sun)}
+.res .h>span{margin-left:auto}
+.filt{min-height:36px;gap:7px}
+.legend .protein-icon .ui-icon{width:16px;height:16px}
+.stat .k .protein-icon .ui-icon{width:18px;height:18px}
+.cell .n .st{display:inline-flex}
+.cell .st .ui-icon{width:12px;height:12px;stroke-width:2}
+h3.sec.has-icon{display:flex;align-items:center;gap:9px}
+h3.sec.has-icon>.ui-icon{width:20px;height:20px;color:var(--accent)}
+label.small>.ui-icon{width:15px;height:15px;margin-right:5px}
+.nextup .ic{display:grid;place-items:center;width:40px;height:40px;flex:0 0 auto;border-radius:12px;background:var(--surface);color:var(--accent)}
+.nextup .ic .ui-icon{width:22px;height:22px}
+.remrow label{position:relative;padding-left:30px;min-width:0}
+.remrow label>.ui-icon{position:absolute;left:0;top:2px;width:19px;height:19px;color:var(--accent)}
+.seg button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px}
+.seg button>.ui-icon{width:17px;height:17px}
+.adj .row{grid-template-columns:64px minmax(0,1fr)}
+.adj .row .art .food-icon{width:64px;height:64px;display:block}
+.vegcta .food-icon{width:68px;height:68px;flex:0 0 auto}
+.vegbanner>span{display:flex;align-items:flex-start;gap:9px;flex:1 1 300px}
+.vegbanner>span>.ui-icon{color:var(--veg);margin-top:2px}
+.nutr h4{display:flex;align-items:center;gap:7px}
+.nutr h4>.ui-icon{width:18px;height:18px;color:var(--accent)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .meal:hover{border-color:color-mix(in srgb,var(--accent) 35%,var(--line));box-shadow:0 4px 14px #244c3610}
+ .meal .art{transition:transform .22s ease}
+ .meal:hover .art{transform:translateY(-2px)}
+}
+@media (prefers-reduced-motion:no-preference){
+ .live .icon-steam{animation:fm-steam 4.5s ease-in-out infinite}
+ .meal:nth-child(2) .icon-steam{animation-delay:.7s}
+ .meal:nth-child(4) .icon-steam{animation-delay:1.4s}
+ .meal.done .icon-steam{animation-play-state:paused}
+ .art.pop{animation:fm-confirm .32s ease-out}
+ @keyframes fm-steam{0%,100%{opacity:.3;transform:translateY(1px)}50%{opacity:.72;transform:translateY(-2px)}}
+ @keyframes fm-confirm{0%{transform:scale(1)}45%{transform:scale(1.075)}100%{transform:scale(1)}}
+}
+/* Living table scene */
+@media (prefers-reduced-motion:no-preference){
+ .table-scene .sc-herb{transform-box:fill-box;transform-origin:10% 100%;animation:sc-sway 3.6s ease-in-out infinite}
+ .table-scene .sc-dish{transform-box:fill-box;transform-origin:50% 100%}
+ .table-scene .sc-d1{animation:sc-bob 4s ease-in-out infinite}
+ .table-scene .sc-d2{animation:sc-bob 4s ease-in-out .9s infinite}
+ .table-scene .sc-fruit{animation:sc-rock 3.2s ease-in-out infinite}
+ .table-scene .sc-milk{animation:sc-bob 5s ease-in-out 1.6s infinite}
+ .table-scene .sc-steam path{opacity:0;animation:sc-steam 3s ease-in-out infinite}
+ .table-scene .sc-steam path:nth-child(2),.table-scene .sc-steam path:nth-child(5){animation-delay:1s}
+ .table-scene .sc-steam path:nth-child(3),.table-scene .sc-steam path:nth-child(6){animation-delay:2s}
+ .table-scene .sc-bubbles circle{opacity:0;animation:sc-rise 3.4s ease-in infinite}
+ .table-scene .sc-bubbles circle:nth-child(2){animation-delay:1.1s}
+ .table-scene .sc-bubbles circle:nth-child(3){animation-delay:2.2s}
+ .table-scene .sc-fork{transform-box:fill-box;transform-origin:50% 100%;animation:sc-tilt 5s ease-in-out infinite}
+ .table-scene .sc-knife{transform-box:fill-box;transform-origin:50% 100%;animation:sc-tilt 5s ease-in-out 2.5s infinite}
+ @keyframes sc-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+ @keyframes sc-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+ @keyframes sc-rock{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-2px)}}
+ @keyframes sc-steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.85}100%{opacity:0;transform:translateY(-8px)}}
+ @keyframes sc-rise{0%{opacity:0;transform:translateY(0)}20%{opacity:.9}100%{opacity:0;transform:translateY(-40px)}}
+ @keyframes sc-tilt{0%,80%,100%{transform:rotate(0)}86%{transform:rotate(-7deg)}92%{transform:rotate(5deg)}}
+}
+@media (prefers-reduced-motion:reduce){.food-icon *,.table-scene *,.art{animation:none!important;transition:none!important}}
+@media (max-width:700px){.brand-meta>small{order:3;flex-basis:100%;font-size:.78rem}.brand{row-gap:9px}.brand-meta{gap:8px}.brand h1{font-size:1.35rem}}
+@media (max-width:520px){
+ .wrap{padding-inline:14px}
+ .brand{padding-block:12px 8px}
+ .brand-mark{width:36px;height:36px;border-radius:10px}
+ .brand h1{gap:9px;font-size:1.3rem}
+ .brand-meta{width:100%;gap:7px}
+ .brand-meta>small{font-size:.75rem}
+ nav.tabs{gap:3px}
+ nav.tabs button{font-size:.85rem;min-height:44px;padding:9px 11px;gap:6px}
+ .meal{grid-template-columns:62px minmax(0,1fr) 32px;gap:10px;padding:12px 10px;border-radius:14px}
+ .meal .art,.meal .art .food-icon{width:62px;height:62px}
+ .meal .what{font-size:.98rem}
+ .meal .slot{font-size:.68rem;gap:5px}
+ .meal .slot time{font-size:.73rem;padding-left:7px;margin-left:1px}
+ .meal .slot>.ui-icon{width:13px;height:13px}
+ .check{width:32px;height:32px;position:relative}
+ .check::before{content:"";position:absolute;inset:-6px}
+ .meal .what .tag{font-size:.72rem}
+ .dayhead{align-items:flex-start}
+ .dayhead h2{font-size:clamp(1.6rem,6.4vw,2rem)}
+ .navbtns{gap:5px}
+ .navbtns input[type="date"]{min-width:0;max-width:180px;min-height:42px}
+ .scene .table-scene{min-height:72px;max-height:96px}
+ .scene{margin-top:14px;border-radius:14px}
+ .swap{flex-wrap:wrap;gap:2px 6px;font-size:.81rem}
+ .res{grid-template-columns:46px minmax(0,1fr);column-gap:9px;padding:12px}
+ .res .art .food-icon{width:44px;height:44px}
+ .remrow{gap:8px;padding:12px 10px}
+ .remrow label{padding-left:26px;font-size:.93rem}
+ .remrow label span{font-size:.77rem}
+ .adj .row{grid-template-columns:54px minmax(0,1fr);gap:10px}
+ .adj .row .art .food-icon{width:54px;height:54px}
+}
+@media (max-width:359px){.meal{grid-template-columns:50px minmax(0,1fr) 30px;gap:8px}.meal .art,.meal .art .food-icon{width:50px;height:50px}.check{width:30px;height:30px}.meal .slot time{border:0;margin:0;padding:0}.remrow label{padding-left:0}.remrow label>.ui-icon{display:none}}

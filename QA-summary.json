@@ -1,0 +1,427 @@
+{
+  "date": "2026-10-12",
+  "method": "Chromium UI checks with locally inlined delivered assets; storage and clipboard stubs. Real hosted installation/device notifications not exercised. Service worker tested separately using a request/cache harness.",
+  "checks": [
+    {
+      "check": "Original menu data unchanged (SHA-256)",
+      "result": "PASS"
+    },
+    {
+      "check": "All seven regions retain all 365 days",
+      "result": "PASS"
+    },
+    {
+      "check": "All original local-storage keys retained",
+      "result": "PASS"
+    },
+    {
+      "check": "Day view: 4 illustrated meal cards",
+      "result": "PASS"
+    },
+    {
+      "check": "Eight labelled navigation icons",
+      "result": "PASS"
+    },
+    {
+      "check": "Decorative SVG accessible attributes",
+      "result": "PASS"
+    },
+    {
+      "check": "Meal completion toggles from the icon control",
+      "result": "PASS"
+    },
+    {
+      "check": "Completion data written to original storage key",
+      "result": "PASS"
+    },
+    {
+      "check": "Meal completion reverses",
+      "result": "PASS"
+    },
+    {
+      "check": "Favourite icon fills and persists",
+      "result": "PASS"
+    },
+    {
+      "check": "Notes persist using the original key",
+      "result": "PASS"
+    },
+    {
+      "check": "Copy action retains the SVG success icon",
+      "result": "PASS"
+    },
+    {
+      "check": "Next-day icon works",
+      "result": "PASS"
+    },
+    {
+      "check": "Previous-day icon works",
+      "result": "PASS"
+    },
+    {
+      "check": "Year boundary navigation disabled correctly",
+      "result": "PASS"
+    },
+    {
+      "check": "Month page and favourite marker render",
+      "result": "PASS"
+    },
+    {
+      "check": "Next-month icon works",
+      "result": "PASS"
+    },
+    {
+      "check": "Previous-month icon works",
+      "result": "PASS"
+    },
+    {
+      "check": "Meal search produces illustrated results",
+      "result": "PASS"
+    },
+    {
+      "check": "Empty search does not throw",
+      "result": "PASS"
+    },
+    {
+      "check": "Favourites search filter works",
+      "result": "PASS"
+    },
+    {
+      "check": "Protein filter retains pressed state",
+      "result": "PASS"
+    },
+    {
+      "check": "Shopping headings use icons",
+      "result": "PASS"
+    },
+    {
+      "check": "Shopping checkboxes still persist",
+      "result": "PASS"
+    },
+    {
+      "check": "Shopping-week navigation works",
+      "result": "PASS"
+    },
+    {
+      "check": "All reminder rows use matching icons",
+      "result": "PASS"
+    },
+    {
+      "check": "Reminder master switch disables times",
+      "result": "PASS"
+    },
+    {
+      "check": "Reminder time retained",
+      "result": "PASS"
+    },
+    {
+      "check": "All diet selectors have icons",
+      "result": "PASS"
+    },
+    {
+      "check": "Diet illustration render: wl",
+      "result": "PASS"
+    },
+    {
+      "check": "Diet illustration render: db",
+      "result": "PASS"
+    },
+    {
+      "check": "Diet illustration render: hh",
+      "result": "PASS"
+    },
+    {
+      "check": "Vegetarian page renders",
+      "result": "PASS"
+    },
+    {
+      "check": "Vegetarian setting stored unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "Vegetarian banner renders without broken markup",
+      "result": "PASS"
+    },
+    {
+      "check": "Guide and original contact remain",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: global",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: asia",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: africa",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: europe",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: namerica",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: samerica",
+      "result": "PASS"
+    },
+    {
+      "check": "Region renders four icons: oceania",
+      "result": "PASS"
+    },
+    {
+      "check": "All menus resolve to valid food-icon keys",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: day at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: month at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: search at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: shop at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: rem at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: diet at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: veg at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: guide at 320px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: day at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: month at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: search at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: shop at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: rem at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: diet at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: veg at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: guide at 360px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: day at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: month at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: search at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: shop at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: rem at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: diet at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: veg at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: guide at 390px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: day at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: month at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: search at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: shop at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: rem at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: diet at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: veg at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: guide at 768px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: day at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: month at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: search at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: shop at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: rem at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: diet at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: veg at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "No horizontal overflow: guide at 1440px",
+      "result": "PASS"
+    },
+    {
+      "check": "Dark theme has readable icon-control surfaces",
+      "result": "PASS"
+    },
+    {
+      "check": "Reduced-motion preference disables food animation",
+      "result": "PASS"
+    },
+    {
+      "check": "No JavaScript runtime errors throughout interaction tests",
+      "result": "PASS"
+    },
+    {
+      "check": "Worker installation precaches every listed local resource",
+      "result": "PASS"
+    },
+    {
+      "check": "SVG icon source is precached",
+      "result": "PASS"
+    },
+    {
+      "check": "Food/interface JavaScript is precached",
+      "result": "PASS"
+    },
+    {
+      "check": "Icon stylesheet is precached",
+      "result": "PASS"
+    },
+    {
+      "check": "Previous Family Menu cache removed",
+      "result": "PASS"
+    },
+    {
+      "check": "Unrelated origin cache preserved",
+      "result": "PASS"
+    },
+    {
+      "check": "Client control claimed on activation",
+      "result": "PASS"
+    },
+    {
+      "check": "Online privacy navigation succeeds",
+      "result": "PASS"
+    },
+    {
+      "check": "Privacy navigation does not overwrite cached planner",
+      "result": "PASS"
+    },
+    {
+      "check": "Planner loads from cache offline",
+      "result": "PASS"
+    },
+    {
+      "check": "Privacy page loads correctly offline",
+      "result": "PASS"
+    },
+    {
+      "check": "Icon preview loads offline",
+      "result": "PASS"
+    },
+    {
+      "check": "Icon script loads offline",
+      "result": "PASS"
+    },
+    {
+      "check": "Icon CSS loads offline",
+      "result": "PASS"
+    },
+    {
+      "check": "Query-string home URL has offline fallback",
+      "result": "PASS"
+    },
+    {
+      "check": "Non-GET requests are not intercepted",
+      "result": "PASS"
+    },
+    {
+      "check": "External requests are not intercepted",
+      "result": "PASS"
+    },
+    {
+      "check": "Notification action focuses existing app window",
+      "result": "PASS"
+    }
+  ],
+  "serviceWorkerMethod": "Node request/cache harness with local filesystem responses and simulated offline failures; not an on-device installation test."
+}
