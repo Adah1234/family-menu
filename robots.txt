@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.familymenuall.com/sitemap.xml
+Sitemap: https://familymenuall.com/sitemap.xml
