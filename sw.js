@@ -1,7 +1,7 @@
 // Bump this version whenever the HTML, CSS, JavaScript or icons change.
-const CACHE = 'family-menu-v11-swaps';
+const CACHE = 'family-menu-v12-pages';
 const FILES = [
-  './', 'index.html', 'manifest.webmanifest', 'privacy.html', 'icon-preview.html',
+  './', 'index.html', 'manifest.webmanifest', 'privacy.html', 'about.html', 'contact.html', 'icon-preview.html',
   'assets/icons.js', 'assets/nutrition.js','assets/swaps.js', 'assets/icon-style.css', 'favicon.ico',
   'icons/app-icon.svg', 'icons/favicon.svg', 'icons/maskable.svg',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png',
