@@ -1,5 +1,5 @@
 // Bump this version whenever the HTML, CSS, JavaScript or icons change.
-const CACHE = 'family-menu-v12-pages';
+const CACHE = 'family-menu-v13-easy';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'privacy.html', 'about.html', 'contact.html', 'icon-preview.html',
   'assets/icons.js', 'assets/nutrition.js','assets/swaps.js', 'assets/icon-style.css', 'favicon.ico',

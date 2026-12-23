@@ -332,6 +332,53 @@ footer{color:var(--muted);font-size:.8rem;margin-top:36px;max-width:65ch}
  .sw-panel{right:0;bottom:0;width:100vw;height:88vh;height:88dvh;border-radius:18px 18px 0 0;border-bottom:0}}
 @media (prefers-reduced-motion:reduce){.sw-fab{animation:none}}
 @media print{.sw-fab,.sw-panel,.sw-ask{display:none!important}}
+
+/* ---------- Start here (first visit) ---------- */
+.wl{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;display:flex;justify-content:center}
+.wl[hidden]{display:none}
+.wl-in{width:min(560px,100%);padding:28px 20px 12px;display:flex;flex-direction:column;min-height:100%}
+.wl-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wl-top img{width:44px;height:44px;border-radius:12px}
+.wl-skip{background:none;border:0;color:var(--muted);font:600 .95rem var(--body);padding:8px;cursor:pointer;text-decoration:underline}
+.wl-dots{display:flex;gap:6px;margin:22px 0 8px}
+.wl-dots i{flex:1;height:5px;border-radius:9px;background:var(--line)}
+.wl-dots i.on{background:var(--accent)}
+.wl h2{font-family:var(--head,inherit);font-size:2rem;line-height:1.1;margin:14px 0 6px}
+.wl p.sub{color:var(--muted);margin:0 0 18px}
+.wl-opts{display:grid;gap:10px}
+.wl-opts.two{grid-template-columns:1fr 1fr}
+.wl-opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:16px 18px;border-radius:16px;border:2px solid var(--line);background:var(--surface);color:var(--fg);font:600 1.08rem var(--body);cursor:pointer;min-height:60px}
+.wl-opt small{display:block;font-weight:400;color:var(--muted);font-size:.85rem;margin-top:2px}
+.wl-opt[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface))}
+.wl-opt .tick{margin-left:auto;width:24px;height:24px;border-radius:50%;border:2px solid var(--line);flex:none}
+.wl-opt[aria-pressed="true"] .tick{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--surface)}
+.wl-foot{margin-top:auto;position:sticky;bottom:0;padding:16px 0 calc(4px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;background:linear-gradient(to top,var(--bg) 75%,transparent)}
+.wl-foot .btn{flex:1;min-height:54px;font-size:1.05rem;justify-content:center}
+/* ---------- Share today's menu ---------- */
+.sharebar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.sharebar .btn{min-height:44px}
+.sharebar .wa{background:#1f9d55;border-color:#1f9d55;color:#fff}
+/* ---------- Bottom navigation (phones) ---------- */
+.bnav{display:none}
+@media (max-width:720px){
+  nav.tabs{display:none}
+  .bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+  .bnav button{display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--muted);font:600 .78rem var(--body);padding:6px 2px;border-radius:12px;cursor:pointer;min-height:54px}
+  .bnav button svg{width:24px;height:24px}
+  .bnav button[aria-current="page"]{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+  body{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+  .sw-fab{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+}
+.more{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.35);display:flex;align-items:flex-end;justify-content:center}
+.more[hidden]{display:none}
+.more-in{width:min(560px,100%);background:var(--surface);border-radius:22px 22px 0 0;padding:10px 16px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.2)}
+.more-in .grab{width:44px;height:5px;border-radius:9px;background:var(--line);margin:6px auto 12px}
+.more-in h3{margin:0 4px 10px;font-size:1.05rem}
+.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.more-grid button{display:flex;align-items:center;gap:10px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:600 .98rem var(--body);cursor:pointer;min-height:56px;text-align:left}
+.more-grid button svg{width:22px;height:22px;color:var(--accent);flex:none}
+.more-grid .wide{grid-column:1/-1}
+@media print{.bnav,.more,.wl,.sharebar{display:none!important}}
 </style>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}img{max-width:100%}</style>
 <link rel="stylesheet" href="assets/icon-style.css">
@@ -460,6 +507,7 @@ function renderDay(){
       ${inPlan&&cur!==todayIdx?'<button class="btn" id="today">Today</button>':""}
     </div>
   </div>
+  <div class="sharebar"><button class="btn primary" data-share>${extraIcon("share")}${cur===todayIdx?"Share today's menu":"Share this day's menu"}</button><a class="btn wa" data-sharewa target="_blank" rel="noopener">WhatsApp</a></div>
   ${photoHTML(region,`Today's ${region==="global"?"family":RNAMES[region]} table`)}
   <div class="scene live" aria-hidden="true">${sceneSVG(d)}</div>
   <div class="chips">
@@ -953,6 +1001,78 @@ try{if("serviceWorker" in navigator&&location.protocol.startsWith("http"))naviga
 updateStreak(); $("#vegToggle").setAttribute("aria-checked",veg); setView(view); scheduleNative();
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){scheduleNative();if(view==="day")renderDay()}});
 
+
+// ---------- Start here, bottom navigation, sharing ----------
+function extraIcon(n){const a='xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ui-icon"';
+  if(n==="share") return `<svg ${a}><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>`;
+  if(n==="grid") return `<svg ${a}><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>`;
+  return icon(n)}
+(function(){
+  const ic=n=>extraIcon(n);
+  // Share text for the day being viewed
+  const shareText=()=>{const d=dateOf(cur), r=M(cur);
+    return `🍽️ Family Menu · ${WD[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]} (${RNAMES[region]}${veg?", vegetarian":""})\n\n`+
+      SLOTS.map(([name,k])=>`${name}: ${r[k]}`).join("\n")+
+      `\n\nFree meal plan for every day 👉 https://familymenuall.com`;};
+  const toastMsg=m=>{let t=document.getElementById("fm-toast");if(!t){t=document.createElement("div");t.id="fm-toast";t.setAttribute("role","status");t.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.2)";document.body.append(t)}t.textContent=m;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>t.hidden=true,2200)};
+  document.addEventListener("click",async e=>{
+    const b=e.target.closest("[data-share]"); if(b){const text=shareText();
+      if(navigator.share){try{await navigator.share({title:"Family Menu",text});}catch(err){} return}
+      try{await navigator.clipboard.writeText(text);toastMsg("Menu copied, paste it into KakaoTalk or any chat")}catch(err){window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank","noopener")}
+      return}
+    const w=e.target.closest("[data-sharewa]"); if(w){w.href="https://wa.me/?text="+encodeURIComponent(shareText());}
+  });
+
+  // Bottom navigation for phones
+  const nav=document.createElement("nav"); nav.className="bnav"; nav.setAttribute("aria-label","Main");
+  const NAV=[["day","sun","Today"],["month","calendar","Plan"],["shop","basket","Shopping"],["more","grid","More"]];
+  nav.innerHTML=NAV.map(([v,i,l])=>`<button data-bn="${v}">${ic(i)}<span>${l}</span></button>`).join("");
+  document.body.append(nav);
+  const sheet=document.createElement("div"); sheet.className="more"; sheet.hidden=true;
+  const MORE=[["search","search","Search meals"],["rem","bell","Reminders"],["diet","plate","Diet"],["veg","leaf","Vegetarian"],["store","star","Printables"],["guide","book","Portions & tips"]];
+  sheet.innerHTML=`<div class="more-in" role="dialog" aria-label="More"><div class="grab"></div><h3>More</h3><div class="more-grid">${MORE.map(([v,i,l])=>`<button data-mv="${v}">${ic(i)}${l}</button>`).join("")}<button class="wide" data-restart>${ic("settings")}Change my region, vegetarian or diet</button></div></div>`;
+  document.body.append(sheet);
+  const closeMore=()=>sheet.hidden=true;
+  sheet.onclick=e=>{if(e.target===sheet)return closeMore(); const m=e.target.closest("[data-mv]"); if(m){closeMore();setView(m.dataset.mv)} if(e.target.closest("[data-restart]")){closeMore();openWelcome()}};
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sheet.hidden)closeMore()});
+  const markNav=()=>{const v=["day","month","shop"].includes(view)?view:"more";nav.querySelectorAll("button").forEach(b=>b.toggleAttribute("aria-current",false)||b.dataset.bn===v&&b.setAttribute("aria-current","page"))};
+  nav.onclick=e=>{const b=e.target.closest("[data-bn]"); if(!b)return; const v=b.dataset.bn;
+    if(v==="more"){sheet.hidden=!sheet.hidden;return}
+    closeMore(); if(v==="day"&&view==="day"&&inPlan&&cur!==todayIdx){go(todayIdx);return} setView(v)};
+  const _sv=setView; setView=function(v){_sv(v);markNav()}; markNav();
+
+  // Start here (first visit)
+  const REG=[["global","Global mix","A bit of everything"],["africa","Africa","Ugali, matoke, beans, greens"],["asia","Asia","Rice, noodles, dal, tofu"],["europe","Europe","Bread, potatoes, fish"],["namerica","North America","Oats, beans, chicken"],["samerica","South America","Rice, beans, arepas, quinoa"],["oceania","Oceania","Fish, kumara, taro"]];
+  const wl=document.createElement("div"); wl.className="wl"; wl.hidden=true; wl.setAttribute("role","dialog"); wl.setAttribute("aria-label","Start here");
+  document.body.append(wl);
+  let step=0, pick={region, veg, diet};
+  const opt=(attr,val,label,sub,on)=>`<button class="wl-opt" data-${attr}="${val}" aria-pressed="${on}">${label}${sub?`<small>${sub}</small>`:""}<span class="tick"></span></button>`.replace(`${label}${sub?`<small>${sub}</small>`:""}`,`<span>${label}${sub?`<small>${sub}</small>`:""}</span>`);
+  function draw(){
+    const dots=`<div class="wl-dots">${[0,1,2].map(i=>`<i class="${i<=step?"on":""}"></i>`).join("")}</div>`;
+    let body="";
+    if(step===0) body=`<h2>Where do you live?</h2><p class="sub">We'll show meals made from foods you can find nearby.</p><div class="wl-opts">${REG.map(([k,l,s])=>opt("wr",k,l,s,pick.region===k)).join("")}</div>`;
+    if(step===1) body=`<h2>Do you eat meat or fish?</h2><p class="sub">You can change this any time.</p><div class="wl-opts">${opt("wv","0","Yes, I eat meat or fish","The full family menu",!pick.veg)}${opt("wv","1","No, I'm vegetarian","Meat-free swaps for every meal",pick.veg)}</div>`;
+    if(step===2) body=`<h2>Any special diet?</h2><p class="sub">We'll add simple tips to each day.</p><div class="wl-opts">${Object.entries(DIETS).map(([k,v])=>opt("wd",k,k==="bal"?"No, just healthy balanced meals":v.name,"",pick.diet===k)).join("")}</div>`;
+    wl.innerHTML=`<div class="wl-in"><div class="wl-top"><img src="icons/app-icon.svg" alt=""><button class="wl-skip" data-wskip>Skip</button></div>${dots}${step===0?`<p class="sub" style="margin:10px 0 0">Welcome to <b>Family Menu 2027</b>, a free healthy meal plan for every day of the year. Three quick questions:</p>`:""}${body}
+      <div class="wl-foot">${step>0?`<button class="btn" data-wback>${ic("chevron-left")}Back</button>`:""}<button class="btn primary" data-wnext>${step<2?"Next":"Show my menu"}</button></div></div>`;
+  }
+  function finish(){
+    if(pick.region!==region){region=pick.region;DATA=ALL[region];try{localStorage.setItem("fm-region",JSON.stringify(region))}catch(err){} const sel=document.getElementById("region"); if(sel) sel.value=region; shopWeek=null;}
+    diet=pick.diet; store.set("fm-diet",diet);
+    store.set("fm-onboarded",true); wl.hidden=true; document.body.style.overflow="";
+    setVeg(pick.veg); go(inPlan?todayIdx:cur); scheduleNative();
+  }
+  wl.onclick=e=>{const t=e.target.closest("button"); if(!t)return;
+    if(t.dataset.wr){pick.region=t.dataset.wr;draw();return}
+    if(t.dataset.wv){pick.veg=t.dataset.wv==="1";draw();return}
+    if(t.dataset.wd){pick.diet=t.dataset.wd;draw();return}
+    if(t.hasAttribute("data-wback")){step--;draw();return}
+    if(t.hasAttribute("data-wnext")){if(step<2){step++;draw();wl.scrollTop=0}else finish();return}
+    if(t.hasAttribute("data-wskip")){store.set("fm-onboarded",true);wl.hidden=true;document.body.style.overflow=""}
+  };
+  window.openWelcome=function(){step=0;pick={region,veg,diet};draw();wl.hidden=false;document.body.style.overflow="hidden";wl.querySelector("[data-wnext]").focus({preventScroll:true})};
+  if(!store.get("fm-onboarded",false)) openWelcome();
+})();
 // ---------- Swap helper chat (assets/swaps.js) ----------
 if(window.FamilyMenuSwaps) FamilyMenuSwaps.mount({getRegion:()=>region,getVeg:()=>veg,getDiet:()=>diet,
   getMeal:slot=>{const r=M(cur);return r[{Breakfast:0,Lunch:1,Dinner:2,Snack:3}[slot]]}});
